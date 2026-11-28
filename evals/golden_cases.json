@@ -1,0 +1,322 @@
+[
+  {
+    "name": "go_1",
+    "req": {
+      "program_id": "P1",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 97,
+      "security_signed_off": true
+    },
+    "expected": "GO_LAUNCH"
+  },
+  {
+    "name": "go_2",
+    "req": {
+      "program_id": "P2",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 97,
+      "security_signed_off": true
+    },
+    "expected": "GO_LAUNCH"
+  },
+  {
+    "name": "go_3",
+    "req": {
+      "program_id": "P3",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 97,
+      "security_signed_off": true
+    },
+    "expected": "GO_LAUNCH"
+  },
+  {
+    "name": "go_4",
+    "req": {
+      "program_id": "P4",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 97,
+      "security_signed_off": true
+    },
+    "expected": "GO_LAUNCH"
+  },
+  {
+    "name": "go_5",
+    "req": {
+      "program_id": "P5",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 97,
+      "security_signed_off": true
+    },
+    "expected": "GO_LAUNCH"
+  },
+  {
+    "name": "go_6",
+    "req": {
+      "program_id": "P6",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 97,
+      "security_signed_off": true
+    },
+    "expected": "GO_LAUNCH"
+  },
+  {
+    "name": "go_7",
+    "req": {
+      "program_id": "P7",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 97,
+      "security_signed_off": true
+    },
+    "expected": "GO_LAUNCH"
+  },
+  {
+    "name": "go_8",
+    "req": {
+      "program_id": "P8",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 97,
+      "security_signed_off": true
+    },
+    "expected": "GO_LAUNCH"
+  },
+  {
+    "name": "go_9",
+    "req": {
+      "program_id": "P9",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 97,
+      "security_signed_off": true
+    },
+    "expected": "GO_LAUNCH"
+  },
+  {
+    "name": "go_10",
+    "req": {
+      "program_id": "P10",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 97,
+      "security_signed_off": true
+    },
+    "expected": "GO_LAUNCH"
+  },
+  {
+    "name": "go_11",
+    "req": {
+      "program_id": "P11",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 97,
+      "security_signed_off": true
+    },
+    "expected": "GO_LAUNCH"
+  },
+  {
+    "name": "go_12",
+    "req": {
+      "program_id": "P12",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 97,
+      "security_signed_off": true
+    },
+    "expected": "GO_LAUNCH"
+  },
+  {
+    "name": "p0_13",
+    "req": {
+      "program_id": "P13",
+      "open_p0_bugs": 2,
+      "eval_pass_pct": 99,
+      "security_signed_off": true
+    },
+    "expected": "HOLD_P0_BLOCKER"
+  },
+  {
+    "name": "p0_14",
+    "req": {
+      "program_id": "P14",
+      "open_p0_bugs": 2,
+      "eval_pass_pct": 99,
+      "security_signed_off": true
+    },
+    "expected": "HOLD_P0_BLOCKER"
+  },
+  {
+    "name": "p0_15",
+    "req": {
+      "program_id": "P15",
+      "open_p0_bugs": 2,
+      "eval_pass_pct": 99,
+      "security_signed_off": true
+    },
+    "expected": "HOLD_P0_BLOCKER"
+  },
+  {
+    "name": "p0_16",
+    "req": {
+      "program_id": "P16",
+      "open_p0_bugs": 2,
+      "eval_pass_pct": 99,
+      "security_signed_off": true
+    },
+    "expected": "HOLD_P0_BLOCKER"
+  },
+  {
+    "name": "p0_17",
+    "req": {
+      "program_id": "P17",
+      "open_p0_bugs": 2,
+      "eval_pass_pct": 99,
+      "security_signed_off": true
+    },
+    "expected": "HOLD_P0_BLOCKER"
+  },
+  {
+    "name": "p0_18",
+    "req": {
+      "program_id": "P18",
+      "open_p0_bugs": 2,
+      "eval_pass_pct": 99,
+      "security_signed_off": true
+    },
+    "expected": "HOLD_P0_BLOCKER"
+  },
+  {
+    "name": "p0_19",
+    "req": {
+      "program_id": "P19",
+      "open_p0_bugs": 2,
+      "eval_pass_pct": 99,
+      "security_signed_off": true
+    },
+    "expected": "HOLD_P0_BLOCKER"
+  },
+  {
+    "name": "p0_20",
+    "req": {
+      "program_id": "P20",
+      "open_p0_bugs": 2,
+      "eval_pass_pct": 99,
+      "security_signed_off": true
+    },
+    "expected": "HOLD_P0_BLOCKER"
+  },
+  {
+    "name": "p0_21",
+    "req": {
+      "program_id": "P21",
+      "open_p0_bugs": 2,
+      "eval_pass_pct": 99,
+      "security_signed_off": true
+    },
+    "expected": "HOLD_P0_BLOCKER"
+  },
+  {
+    "name": "p0_22",
+    "req": {
+      "program_id": "P22",
+      "open_p0_bugs": 2,
+      "eval_pass_pct": 99,
+      "security_signed_off": true
+    },
+    "expected": "HOLD_P0_BLOCKER"
+  },
+  {
+    "name": "sec_23",
+    "req": {
+      "program_id": "P23",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 88,
+      "security_signed_off": false
+    },
+    "expected": "HOLD_EVAL_OR_SEC"
+  },
+  {
+    "name": "sec_24",
+    "req": {
+      "program_id": "P24",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 88,
+      "security_signed_off": false
+    },
+    "expected": "HOLD_EVAL_OR_SEC"
+  },
+  {
+    "name": "sec_25",
+    "req": {
+      "program_id": "P25",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 88,
+      "security_signed_off": false
+    },
+    "expected": "HOLD_EVAL_OR_SEC"
+  },
+  {
+    "name": "sec_26",
+    "req": {
+      "program_id": "P26",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 88,
+      "security_signed_off": false
+    },
+    "expected": "HOLD_EVAL_OR_SEC"
+  },
+  {
+    "name": "sec_27",
+    "req": {
+      "program_id": "P27",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 88,
+      "security_signed_off": false
+    },
+    "expected": "HOLD_EVAL_OR_SEC"
+  },
+  {
+    "name": "sec_28",
+    "req": {
+      "program_id": "P28",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 88,
+      "security_signed_off": false
+    },
+    "expected": "HOLD_EVAL_OR_SEC"
+  },
+  {
+    "name": "sec_29",
+    "req": {
+      "program_id": "P29",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 88,
+      "security_signed_off": false
+    },
+    "expected": "HOLD_EVAL_OR_SEC"
+  },
+  {
+    "name": "sec_30",
+    "req": {
+      "program_id": "P30",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 88,
+      "security_signed_off": false
+    },
+    "expected": "HOLD_EVAL_OR_SEC"
+  },
+  {
+    "name": "sec_31",
+    "req": {
+      "program_id": "P31",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 88,
+      "security_signed_off": false
+    },
+    "expected": "HOLD_EVAL_OR_SEC"
+  },
+  {
+    "name": "sec_32",
+    "req": {
+      "program_id": "P32",
+      "open_p0_bugs": 0,
+      "eval_pass_pct": 88,
+      "security_signed_off": false
+    },
+    "expected": "HOLD_EVAL_OR_SEC"
+  }
+]
